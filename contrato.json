@@ -1,0 +1,41 @@
+{
+  "$schema": "https://github.com/Lucas-Belucci-Bellini/baluarte-docs/blob/main/contrato.schema.json",
+  "nome": "baluarte-jarvis-tools",
+  "titulo": "J.A.R.V.I.S. — ferramentas",
+  "versao": "0.0.0",
+  "maturidade": "backlog",
+  "dono": "Lucas-Belucci-Bellini",
+  "responsabilidade": "Ferramentas e capacidades do agente, incluindo o Git Nexus e o Hermes.",
+  "onda": 5,
+  "prioridade": "P2",
+  "rotas": [
+    "/git-nexus"
+  ],
+  "eventos": {
+    "emite": [
+      "nucleo:event",
+      "nucleo:status",
+      "hermes:engine"
+    ],
+    "consome": [
+      "nucleo:event",
+      "nucleo:status",
+      "hermes:engine"
+    ]
+  },
+  "dependencias": [
+    "baluarte-jarvis-core"
+  ],
+  "dependentes": [],
+  "integracao": {
+    "modo": "modulo-esm",
+    "orquestrador": "baluarte-core",
+    "registro": "registrarModulo(contrato, montar)",
+    "status": "proposto"
+  },
+  "inventario": {
+    "origem": "Lucas-Belucci-Bellini/Projeto-Baluarte",
+    "gerado_em": "2026-08-01",
+    "arquivos": 28
+  }
+}
