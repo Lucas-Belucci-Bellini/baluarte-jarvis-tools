@@ -11,7 +11,7 @@
 export default {
   nome: 'jarvis-tools',
   versao: '0.1.0',
-  contrato: '1.0.0',
+  contrato: '1.1.0',
   natureza: 'paginas',
 
   /* Vazio de propósito: nada foi extraído ainda. Declarar rota cujo load
@@ -28,6 +28,22 @@ export default {
     { path: '/jarvis-vision', titulo: 'JARVIS Vision', peso: 'pesado', origem: 'src/pages/jarvis-vision.js' },
     { path: '/visao', titulo: 'Visão', peso: 'pesado', origem: 'src/pages/visao.js' },
     { path: '/apis', titulo: 'APIs', peso: 'pesado', origem: 'src/pages/apis.js' },
+  ],
+
+  /* O que este domínio expõe na home (contrato §1.2, decisão D-003).
+   *
+   * Este contador estava CRAVADO no home.js como literal 187, sem dizer de
+   * onde vinha. Ele tem fonte — é o tamanho do grafo do codemap — mas, como
+   * literal solto numa página de outro domínio, ele envelhece calado toda vez
+   * que o codemap é regerado. Declarado aqui, com fonte, o dono do número
+   * passa a ser quem o produz. */
+  destaques: [
+    {
+      rotulo: 'Módulos',
+      rota: '/git-nexus',
+      total: 187,
+      fonte: 'src/data/codemap.json — nodes.length (medido em 2026-08-02; regerado por npm run gen-codemap)',
+    },
   ],
 
   /* Declarar é obrigatório: evento não declarado é acoplamento escondido. */
